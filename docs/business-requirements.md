@@ -65,3 +65,40 @@ and make data-driven business decisions.
 - Delayed shipment.
 - Missing or damaged shipment.
 
+
+
+## 3. Business Problems
+
+### 3.1 Shipment Delays
+The company lacks centralized visibility into shipment
+delays across different delivery stages.
+
+### 3.2 Warehouse Inefficiency
+The company cannot easily identify underperforming
+warehouses or measure their processing efficiency.
+
+### 3.3 Delivery Cost Visibility
+The company lacks a unified view of delivery costs
+per shipment, making cost analysis difficult.
+
+### 3.4 Failed Deliveries
+The company needs better visibility into failed delivery
+attempts and their impact on operations.
+
+### 3.5 Fragmented Data
+Business data is distributed across multiple
+independent operational systems, making unified
+reporting and analysis difficult.
+
+
+
+## 4. Business KPIs
+
+| KPI | Description |
+|---|---|
+| On-Time Delivery Rate | Percentage of shipments delivered on or before the expected delivery time. |
+| Average Delivery Time | Average time between shipment dispatch and actual delivery. |
+| Warehouse Processing Time | Time required to prepare an order for dispatch. |
+| Cost Per Shipment | Total delivery cost divided by completed shipments. |
+| Failed Delivery Rate | Percentage of shipments with failed delivery attempts. |
+
